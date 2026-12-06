@@ -10,6 +10,17 @@ scholar:
   updated: Oct 2026
   url: https://scholar.google.com/citations?user=AgtKCIIAAAAJ
 journal:
+- text: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2026). An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition. *Cement and Concrete Composites*, in press.'
+  link: https://www.sciencedirect.com/science/article/pii/S0958946526004543
+  bib: |-
+    @article{yu2026elasto,
+      author = {Yu, Jidu and Chandra, Bodhinanda and Wilkes, Christopher and Zhao, Jidong and Soga, Kenichi},
+      title = {An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition},
+      journal = {Cement and Concrete Composites},
+      year = {2026},
+      note = {In press},
+      url = {https://www.sciencedirect.com/science/article/pii/S0958946526004543}
+    }
 - text: 'Chen X.Y., Zhao J.D.\*, **Yu J.D.** (2026). The infiltration paradox: Pore-gas pressure controls on early slope failure during rapid hydraulic loading. *Engineering Geology*, 109124.'
   link: https://doi.org/10.1016/j.enggeo.2026.109124
   bib: |-
@@ -284,17 +295,6 @@ chinese:
     }
 under_review:
 - text: Liu X.Y., Gao G., **Yu J.D.**, Meguid M.A., Zhang F.S. (2026). Micromechanical characterization of fracture evolution in confined jointed rocks using a 3D grain-based model. Submitted to *Rock Mechanics and Rock Engineering*.
-- text: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2025). An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition. Submitted to *Cement and Concrete Composites*. arXiv:2512.23364.'
-  link: https://arxiv.org/abs/2512.23364
-  bib: |-
-    @misc{yu2025elasto,
-      author = {Yu, Jidu and Chandra, Bodhinanda and Wilkes, C. and Zhao, Jidong and Soga, Kenichi},
-      title = {An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition},
-      year = {2025},
-      eprint = {2512.23364},
-      archivePrefix = {arXiv},
-      doi = {10.48550/arXiv.2512.23364}
-    }
 conference:
 - text: '**Yu J.D.**, Zhao J.D.\* (2026). High-fidelity multiscale framework for modelling permafrost thaw-related geohazards. *Proceedings of the 21st International Conference on Soil Mechanics and Geotechnical Engineering (ICSMGE)*, 1743–1746, Vienna, Austria.'
   bib: |-
