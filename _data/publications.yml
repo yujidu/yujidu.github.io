@@ -10,15 +10,16 @@ scholar:
   updated: Oct 2026
   url: https://scholar.google.com/citations?user=AgtKCIIAAAAJ
 journal:
-- text: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2026). An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition. *Cement and Concrete Composites*, in press.'
+- text: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2027). An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition. *Cement and Concrete Composites*, 177, 106913.'
   link: https://www.sciencedirect.com/science/article/pii/S0958946526004543
   bib: |-
-    @article{yu2026elasto,
+    @article{yu2027elasto,
       author = {Yu, Jidu and Chandra, Bodhinanda and Wilkes, Christopher and Zhao, Jidong and Soga, Kenichi},
       title = {An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition},
       journal = {Cement and Concrete Composites},
-      year = {2026},
-      note = {In press},
+      volume = {177},
+      pages = {106913},
+      year = {2027},
       url = {https://www.sciencedirect.com/science/article/pii/S0958946526004543}
     }
 - text: 'Chen X.Y., Zhao J.D.\*, **Yu J.D.** (2026). The infiltration paradox: Pore-gas pressure controls on early slope failure during rapid hydraulic loading. *Engineering Geology*, 109124.'

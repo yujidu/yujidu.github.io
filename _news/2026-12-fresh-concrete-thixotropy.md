@@ -6,7 +6,7 @@ label: Cement and Concrete Composites
 image_fit: cover
 headline: 'An elasto-viscoplastic thixotropic model for fresh concrete capturing flow-rest transition'
 summary: Our solid-like, thixotropic model for fresh concrete, implemented in the material point method, predicts when flowing concrete comes to rest without ad hoc stopping criteria.
-citation: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2026). *Cement and Concrete Composites*, in press.'
+citation: '**Yu J.D.**, Chandra B.\*, Wilkes C., Zhao J.D., Soga K. (2027). *Cement and Concrete Composites*, 177, 106913.'
 link: https://www.sciencedirect.com/science/article/pii/S0958946526004543
 ---
 
