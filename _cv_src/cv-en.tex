@@ -1,8 +1,23 @@
 \documentclass[10pt]{article}
 \usepackage[letterpaper,margin=0.72in,bottom=0.8in,footskip=0.35in]{geometry}
-\usepackage{xeCJK}            % Chinese journal names in the reference list
-\setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC SemiBold]
-\setCJKsansfont{Noto Sans CJK SC}
+\usepackage{iftex}
+\RequireXeTeX % compile with XeLaTeX (Overleaf: Menu > Compiler > XeLaTeX)
+\usepackage{xeCJK}
+% Chinese fonts: Noto CJK where installed, otherwise the Fandol fonts that ship with TeX Live
+\IfFontExistsTF{Noto Serif CJK SC SemiBold}{%
+  \setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC SemiBold]%
+}{\IfFontExistsTF{Noto Serif CJK SC}{%
+  \setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC Bold]%
+}{%
+  \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf, ItalicFont=FandolKai-Regular.otf]%
+}}
+\IfFontExistsTF{Noto Sans CJK SC Medium}{%
+  \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Medium]%
+}{\IfFontExistsTF{Noto Sans CJK SC}{%
+  \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]%
+}{%
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]%
+}}
 \usepackage{cvstyle}
 
 \renewcommand{\sectionlabel}[1]{{\addfontfeature{LetterSpace=6}\MakeUppercase{#1}}}

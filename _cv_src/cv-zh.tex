@@ -1,8 +1,23 @@
 \documentclass[10pt]{article}
 \usepackage[a4paper,margin=18mm,bottom=20mm,footskip=9mm]{geometry}
+\usepackage{iftex}
+\RequireXeTeX % compile with XeLaTeX (Overleaf: Menu > Compiler > XeLaTeX)
 \usepackage{xeCJK}
-\setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC SemiBold]
-\setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Medium]
+% Chinese fonts: Noto CJK where installed, otherwise the Fandol fonts that ship with TeX Live
+\IfFontExistsTF{Noto Serif CJK SC SemiBold}{%
+  \setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC SemiBold]%
+}{\IfFontExistsTF{Noto Serif CJK SC}{%
+  \setCJKmainfont{Noto Serif CJK SC}[ItalicFont=Noto Serif CJK SC, BoldFont=Noto Serif CJK SC Bold]%
+}{%
+  \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf, ItalicFont=FandolKai-Regular.otf]%
+}}
+\IfFontExistsTF{Noto Sans CJK SC Medium}{%
+  \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Medium]%
+}{\IfFontExistsTF{Noto Sans CJK SC}{%
+  \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]%
+}{%
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]%
+}}
 \usepackage{cvstyle}
 \xeCJKsetup{CJKspace=false}
 \linespread{1.18}
